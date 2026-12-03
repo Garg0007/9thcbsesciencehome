@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GYANU AI by Rishi Sir — CBSE Class 9 Science Complete Digital Learning Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-dark: #312e81;
+      --violet: #7c3aed;
+      --teal: #0d9488;
+      --teal-light: #14b8a6;
+      --amber: #f59e0b;
+      --rose: #e11d48;
+      --sky: #0284c7;
+      --emerald: #059669;
+      --bg-main: #f1f5f9;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --header-grad: linear-gradient(135deg, #1e1b4b 0%, #312e81 35%, #4f46e5 70%, #0d9488 100%);
+      --hero-grad: linear-gradient(135deg, #eef2ff 0%, #f0fdfa 100%);
+      --shadow-md: 0 10px 26px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 18px 42px rgba(79, 70, 229, 0.18);
+    }
+
+    body.dark-mode {
+      --bg-main: #070b14;
+      --card-bg: #11192c;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #253352;
+      --hero-grad: linear-gradient(135deg, #131c31 0%, #0f292a 100%);
+      --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.45);
+      --shadow-lg: 0 18px 44px rgba(0, 0, 0, 0.65);
+    }
+
+    /* ANTI-COPY & ANTI-PRINT PROTECTION */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', 'Noto Sans Devanagari', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    @media print {
+      body { display: none !important; }
+    }
+
+    input {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.55;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      padding-bottom: 44px;
+    }
+
+    .app-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px;
+    }
+
+    /* ================= TOP BRAND HEADER ================= */
+    .top-header {
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 24px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .top-header::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(94, 234, 212, 0.22) 0%, transparent 70%);
+      top: -90px;
+      right: -60px;
+      pointer-events: none;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      z-index: 1;
+    }
+
+    .owl-logo {
+      width: 72px;
+      height: 72px;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+      border: 3px solid #5eead4;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .owl-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(94, 234, 212, 0.2);
+      border: 1px solid rgba(94, 234, 212, 0.55);
+      color: #ccfbf1;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 4px;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.55rem;
+      font-weight: 900;
+      line-height: 1.18;
+      letter-spacing: -0.3px;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    }
+
+    .brand-titles p {
+      font-size: 0.88rem;
+      opacity: 0.94;
+      font-weight: 500;
+      margin-top: 3px;
+    }
+
+    .greeting-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(6px);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-top: 7px;
+      border: 1px solid rgba(255,255,255,0.34);
+      cursor: pointer;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      z-index: 1;
+    }
+
+    .action-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .intro-trigger-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+
+    .feedback-btn {
+      background: linear-gradient(135deg, #25D366, #16a34a);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+
+    /* ================= HERO STATS STRIP ================= */
+    .hero-strip {
+      background: var(--hero-grad);
+      border: 2px solid var(--border-color);
+      border-radius: 22px;
+      padding: 18px 20px;
+      margin-top: 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-top h2 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    body.dark-mode .hero-top h2 { color: #a5b4fc; }
+
+    .hero-top p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+      gap: 10px;
+    }
+
+    .stat-box {
+      background: var(--card-bg);
+      border: 1.5px solid var(--border-color);
+      border-radius: 14px;
+      padding: 10px 12px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+    }
+
+    .stat-box .s-val {
+      font-size: 1.18rem;
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+    body.dark-mode .stat-box .s-val { color: #5eead4; }
+
+    .stat-box .s-lbl {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* ================= SECTION HEADING ================= */
+    .sec-heading {
+      margin-top: 22px;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .sec-heading h2 {
+      font-size: 1.24rem;
+      font-weight: 800;
+      color: var(--text-main);
+    }
+
+    .sec-heading span {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--teal);
+      background: rgba(13, 148, 136, 0.12);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    body.dark-mode .sec-heading span { color: #5eead4; }
+
+    /* ================= 6 LEARNING PORTAL CARDS ================= */
+    .portals-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 18px;
+    }
+
+    .portal-card {
+      background: var(--card-bg);
+      border: 2px solid var(--border-color);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .portal-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 6px;
+      background: var(--accent, var(--primary));
+    }
+
+    .portal-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent, var(--primary));
+      box-shadow: var(--shadow-lg);
+    }
+
+    .p-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .p-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 16px;
+      background: var(--accent-soft, rgba(79,70,229,0.12));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.7rem;
+      flex-shrink: 0;
+    }
+
+    .p-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft, rgba(79,70,229,0.12));
+      color: var(--accent, var(--primary));
+    }
+    body.dark-mode .p-tag { filter: brightness(1.3); }
+
+    .p-title {
+      font-size: 1.16rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-top: 8px;
+    }
+
+    .p-desc {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-top: 5px;
+      font-weight: 500;
+    }
+
+    .p-features {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+
+    .p-chip {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 8px;
+      background: var(--bg-main);
+      color: var(--text-muted);
+      border: 1px solid var(--border-color);
+    }
+
+    .p-cta {
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 14px;
+      border: none;
+      text-decoration: none;
+      font-size: 0.9rem;
+      font-weight: 800;
+      color: #ffffff;
+      background: var(--accent-grad, linear-gradient(135deg, #4f46e5, #0d9488));
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.14);
+      transition: transform 0.18s ease, opacity 0.18s ease;
+    }
+
+    .p-cta:hover {
+      transform: translateY(-1px);
+      opacity: 0.95;
+    }
+
+    /* ================= 4-STEP STUDY ROADMAP ================= */
+    .roadmap-card {
+      margin-top: 24px;
+      background: var(--card-bg);
+      border: 2px solid var(--border-color);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .step-box {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      border-radius: 16px;
+      padding: 14px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--primary), var(--teal));
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .step-box h4 {
+      font-size: 0.94rem;
+      font-weight: 800;
+      color: var(--text-main);
+      margin-bottom: 4px;
+    }
+
+    .step-box p {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    /* ================= MODALS ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.75);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9998;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--card-bg);
+      border-radius: 24px;
+      padding: 24px;
+      width: 100%;
+      max-width: 560px;
+      border: 2.5px solid var(--primary);
+      box-shadow: 0 24px 54px rgba(0,0,0,0.4);
+      max-height: 90vh;
+      overflow-y: auto;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .modal-header h2 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--primary);
+    }
+    body.dark-mode .modal-header h2 { color: #a5b4fc; }
+
+    .close-x {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .intro-script-box {
+      background: var(--bg-main);
+      border-left: 4px solid var(--teal);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      margin-bottom: 16px;
+    }
+
+    .intro-script-box ol {
+      margin: 8px 0 8px 20px;
+    }
+
+    .intro-script-box li {
+      margin-bottom: 5px;
+    }
+
+    .intro-wa-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .modal-audio-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-cta {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(135deg, #4f46e5, #0d9488);
+    }
+
+    .audio-cta.stop {
+      background: #ef4444;
+      flex: 0.5;
+    }
+
+    /* ================= FOOTER & COPYRIGHT ================= */
+    .footer-card {
+      margin-top: 26px;
+      background: var(--header-grad);
+      color: #fff;
+      border-radius: 22px;
+      padding: 20px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .wa-btn {
+      background: #25D366;
+      color: #fff;
+      text-decoration: none;
+      padding: 11px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.22);
+    }
+
+    .copyright-strip {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px;
+      border-top: 1.5px solid var(--border-color);
+    }
+
+    /* ================= UNAUTHORIZED LOCK SCREEN ================= */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 24px;
+      text-align: center;
+    }
+    .lock-card {
+      background: #1e293b;
+      border: 2px solid #ef4444;
+      border-radius: 22px;
+      padding: 32px 24px;
+      max-width: 480px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .lock-card h1 { color: #f87171; font-size: 1.5rem; margin-bottom: 10px; }
+    .lock-card p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 14px; }
+
+    @media (max-width: 600px) {
+      .brand-titles h1 { font-size: 1.28rem; }
+      .owl-logo { width: 58px; height: 58px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container" id="mainApp">
+  <!-- TOP BRAND HEADER (Consistent 4-Button Layout) -->
+  <header class="top-header">
+    <div class="brand-left">
+      <div class="owl-logo" title="Gyanu AI By Rishi Sir">
+        <img src="channels4_profile (1).jpg" alt="Gyanu AI" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 rx=%2260%22 fill=%22%23312e81%22/><text x=%2260%22 y=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2217%22 fill=%22%235eead4%22 text-anchor=%22middle%22>Gyanu AI</text><text x=%2260%22 y=%2280%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2211%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>By Rishi Sir</text></svg>';" />
+      </div>
+      <div class="brand-titles">
+        <span class="brand-badge">🦉 Official Learning Studio • NEP 2020 Aligned</span>
+        <h1>GYANU AI by Rishi Sir</h1>
+        <p>CBSE Class 9 Science — All-in-One Interactive Digital Portal</p>
+        <div class="greeting-pill" onclick="changeStudentName()" title="Click to personalize your name">
+          <span>👋</span>
+          <span id="studentGreeting">Welcome, Champion! (Tap to set name)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <a href="#roadmap" class="action-btn">🗺️ Roadmap</a>
+      <button class="action-btn intro-trigger-btn" onclick="openIntroModal()">🎙️ Welcome Intro</button>
+      <a href="https://wa.me/919251477188?text=Namaste%20Rishi%20Sir!%20Main%20Gyanu%20AI%20ka%20Class%209%20CBSE%20Science%20Master%20Portal%20use%20kar%20raha%2Frahi%20hoon.%20Mera%20feedback%20%2F%20dusre%20subjects%20ke%20liye%20request%20hai%3A%20" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 Feedback</a>
+      <button class="action-btn" id="themeBtn" onclick="toggleDarkMode()">🌙 Night</button>
+    </div>
+  </header>
+
+  <!-- HERO STATS STRIP -->
+  <section class="hero-strip">
+    <div class="hero-top">
+      <div>
+        <h2>🚀 Complete Class 9 NCERT Science Mastery — 6 Smart Learning Studios</h2>
+        <p>Watch, Listen, Read, Visualize, Revise & Test Yourself — Everything in One Place!</p>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <div class="s-val">13</div>
+        <div class="s-lbl">NCERT Chapters</div>
+      </div>
+      <div class="stat-box">
+        <div class="s-val">26</div>
+        <div class="s-lbl">Video Lectures</div>
+      </div>
+      <div class="stat-box">
+        <div class="s-val">13</div>
+        <div class="s-lbl">Audio Podcasts</div>
+      </div>
+      <div class="stat-box">
+        <div class="s-val">668</div>
+        <div class="s-lbl">3D Flashcards</div>
+      </div>
+      <div class="stat-box">
+        <div class="s-val">650</div>
+        <div class="s-lbl">Quiz Questions</div>
+      </div>
+      <div class="stat-box">
+        <div class="s-val">8</div>
+        <div class="s-lbl">Diagram Labs</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 LEARNING STUDIOS GRID -->
+  <div class="sec-heading">
+    <h2>✨ Choose Your Learning Studio</h2>
+    <span>All 6 Portals Live & Ready</span>
+  </div>
+
+  <main class="portals-grid">
+    <!-- 1. VIDEO LECTURES HUB -->
+    <article class="portal-card" style="--accent:#e11d48; --accent-soft:rgba(225,29,72,0.12); --accent-grad:linear-gradient(135deg,#e11d48,#f43f5e);">
+      <div>
+        <div class="p-head">
+          <div class="p-icon">🎥</div>
+          <span class="p-tag">26 Videos • 13 Chapters</span>
+        </div>
+        <h3 class="p-title">Video Lectures Hub</h3>
+        <p class="p-desc">Concept-clear chapter-wise video explanations with progress tracking and subject filters.</p>
+        <div class="p-features">
+          <span class="p-chip">▶ Full Syllabus</span>
+          <span class="p-chip">✅ Progress Tracker</span>
+          <span class="p-chip">🔍 Quick Search</span>
+        </div>
+      </div>
+      <a href="https://9thsciencevideo.vercel.app" class="p-cta">
+        <span>🎥 Open Video Hub</span>
+        <span>➔</span>
+      </a>
+    </article>
+
+    <!-- 2. AUDIO PODCAST STUDIO -->
+    <article class="portal-card" style="--accent:#7c3aed; --accent-soft:rgba(124,58,237,0.12); --accent-grad:linear-gradient(135deg,#7c3aed,#4f46e5);">
+      <div>
+        <div class="p-head">
+          <div class="p-icon">🎧</div>
+          <span class="p-tag">13 Audio Podcasts</span>
+        </div>
+        <h3 class="p-title">Audio Podcast Studio</h3>
+        <p class="p-desc">Screen-free revision! Listen to chapter summaries anywhere with speed control & 10s skip.</p>
+        <div class="p-features">
+          <span class="p-chip">⚡ 0.75x–2x Speed</span>
+          <span class="p-chip">⏪ 10s Skip</span>
+          <span class="p-chip">🎧 Hands-Free</span>
+        </div>
+      </div>
+      <a href="https://9thcbsescienceaudio.vercel.app" class="p-cta">
+        <span>🎧 Open Audio Studio</span>
+        <span>➔</span>
+      </a>
+    </article>
+
+    <!-- 3. SMART NOTES HUB -->
+    <article class="portal-card" style="--accent:#0284c7; --accent-soft:rgba(2,132,199,0.12); --accent-grad:linear-gradient(135deg,#0284c7,#0d9488);">
+      <div>
+        <div class="p-head">
+          <div class="p-icon">📘</div>
+          <span class="p-tag">13 Chapters PDF</span>
+        </div>
+        <h3 class="p-title">Smart Notes Hub</h3>
+        <p class="p-desc">Crisp exam-focused NCERT notes inside a smooth, scrollable reader with Auto-Resume.</p>
+        <div class="p-features">
+          <span class="p-chip">📜 Smooth Scroll</span>
+          <span class="p-chip">🖥️ Fullscreen</span>
+          <span class="p-chip">🔖 Auto-Resume</span>
+        </div>
+      </div>
+      <a href="https://9thcbsesciencenotes.vercel.app" class="p-cta">
+        <span>📘 Open Smart Notes</span>
+        <span>➔</span>
+      </a>
+    </article>
+
+    <!-- 4. INTERACTIVE DIAGRAM LAB -->
+    <article class="portal-card" style="--accent:#0d9488; --accent-soft:rgba(13,148,136,0.12); --accent-grad:linear-gradient(135deg,#0d9488,#10b981);">
+      <div>
+        <div class="p-head">
+          <div class="p-icon">🔬</div>
+          <span class="p-tag">8 Visual Labs</span>
+        </div>
+        <h3 class="p-title">Interactive Diagram Lab</h3>
+        <p class="p-desc">Tap any labelled part to explore functions & Hindi tricks! Includes Learn, Label & Compare modes.</p>
+        <div class="p-features">
+          <span class="p-chip">👆 Tap & Learn</span>
+          <span class="p-chip">🏷️ Label Practice</span>
+          <span class="p-chip">⚖️ Compare Mode</span>
+        </div>
+      </div>
+      <a href="https://9thcbsesciencediagrams.vercel.app" class="p-cta">
+        <span>🔬 Open Diagram Lab</span>
+        <span>➔</span>
+      </a>
+    </article>
+
+    <!-- 5. SMART 3D FLASHCARDS -->
+    <article class="portal-card" style="--accent:#f59e0b; --accent-soft:rgba(245,158,11,0.14); --accent-grad:linear-gradient(135deg,#f59e0b,#ea580c);">
+      <div>
+        <div class="p-head">
+          <div class="p-icon">🃏</div>
+          <span class="p-tag">668 Interactive Cards</span>
+        </div>
+        <h3 class="p-title">Smart 3D Flashcards</h3>
+        <p class="p-desc">Active recall for Formulas, SI Units, Fill-in-the-Blanks & Concepts with XP, Streak & Spaced Repetition.</p>
+        <div class="p-features">
+          <span class="p-chip">🔄 3D Flip</span>
+          <span class="p-chip">💡 Smart Clues</span>
+          <span class="p-chip">🔴 Hard Deck</span>
+        </div>
+      </div>
+      <a href="https://9thcbsesciencefcards.vercel.app" class="p-cta">
+        <span>🃏 Open 3D Flashcards</span>
+        <span>➔</span>
+      </a>
+    </article>
+
+    <!-- 6. COMPETENCY QUIZ ARENA -->
+    <article class="portal-card" style="--accent:#4f46e5; --accent-soft:rgba(79,70,229,0.12); --accent-grad:linear-gradient(135deg,#312e81,#4f46e5);">
+      <div>
+        <div class="p-head">
+          <div class="p-icon">🎯</div>
+          <span class="p-tag">650 CBSE Questions</span>
+        </div>
+        <h3 class="p-title">Competency Quiz Arena</h3>
+        <p class="p-desc">MCQs, True/False, Fill Blanks, Assertion-Reason & Case Studies with 4 Game Modes & Report Card.</p>
+        <div class="p-features">
+          <span class="p-chip">⚡ 60s Rapid Fire</span>
+          <span class="p-chip">📝 20-Q Mock</span>
+          <span class="p-chip">🛟 50-50 Lifeline</span>
+        </div>
+      </div>
+      <a href="https://9thcbsesciencequiz.vercel.app" class="p-cta">
+        <span>🎯 Open Quiz Arena</span>
+        <span>➔</span>
+      </a>
+    </article>
+  </main>
+
+  <!-- 4-STEP SMART STUDY ROADMAP -->
+  <section class="roadmap-card" id="roadmap">
+    <h3 style="font-size:1.12rem;font-weight:800;color:var(--primary);">🗺️ Rishi Sir's 4-Step Formula to Score 95%+ in Class 9 Science</h3>
+    <div class="roadmap-grid">
+      <div class="step-box">
+        <span class="step-num">STEP 1</span>
+        <h4>🎥 Watch & 🎧 Listen</h4>
+        <p>Start any chapter with the <strong>Video Hub</strong>, then reinforce it screen-free using the <strong>Audio Podcast</strong>.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">STEP 2</span>
+        <h4>📘 Read & 🔬 Visualize</h4>
+        <p>Revise key points from <strong>Smart Notes</strong> and master NCERT figures in the <strong>Interactive Diagram Lab</strong>.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">STEP 3</span>
+        <h4>🃏 Lock in Memory</h4>
+        <p>Flip through <strong>668 Smart 3D Flashcards</strong> to memorize every formula, SI unit, and definition permanently.</p>
+      </div>
+      <div class="step-box">
+        <span class="step-num">STEP 4</span>
+        <h4>🎯 Test & Master</h4>
+        <p>Attempt the <strong>20-Q CBSE Mock Test</strong> & <strong>Assertion-Reason</strong> in Quiz Arena and retry wrong answers!</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer-card">
+    <div>
+      <h3 style="font-size:1.12rem;font-weight:900;">🦉 GYANU AI By Rishi Sir — Empowering Smart Learners</h3>
+      <p style="font-size:0.84rem;opacity:0.92;margin-top:2px;">Want Maths, SST, or other Class Portals? Share your feedback directly with Rishi Sir!</p>
+    </div>
+    <a href="https://wa.me/919251477188?text=Namaste%20Rishi%20Sir!%20Main%20Gyanu%20AI%20ka%20Class%209%20CBSE%20Science%20Master%20Portal%20use%20kar%20raha%2Frahi%20hoon.%20Mera%20feedback%20%2F%20dusre%20subjects%20ke%20liye%20request%20hai%3A%20" target="_blank" rel="noopener noreferrer" class="wa-btn">
+      💬 Connect with Rishi Sir: 9251477188
+    </a>
+  </footer>
+
+  <!-- MANDATORY COPYRIGHT NOTICE -->
+  <div class="copyright-strip">
+    © 2026 Gyanu AI by Rishi Sir. All Rights Reserved.
+  </div>
+</div>
+
+<!-- WELCOME INTRO MODAL -->
+<div class="modal-backdrop" id="introModal" onclick="if(event.target===this) closeIntroModal()">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>🎙️ Welcome to GYANU AI by Rishi Sir</h2>
+      <button class="close-x" onclick="closeIntroModal()">✕</button>
+    </div>
+
+    <div class="intro-script-box">
+      <p><strong>Hello students!</strong> Welcome to <strong>GYANU AI by Rishi Sir</strong> — CBSE Class 9 Science ke <strong>Complete Digital Learning Studio</strong> mein aapka swagat hai!</p>
+      <p style="margin-top:8px;">Yahan aapko aapki NCERT Science book ke <strong>sabhi 13 chapters</strong> ke liye <strong>6 powerful learning studios</strong> ek hi jagah milte hain:</p>
+      <ol>
+        <li><strong>🎥 Video Lectures Hub (26 Videos)</strong> — Concept ko gehrai se samajhne ke liye.</li>
+        <li><strong>🎧 Audio Podcast Studio (13 Chapters)</strong> — Bina screen dekhe quick revision ke liye.</li>
+        <li><strong>📘 Smart Notes Hub</strong> — Exam-focused crisp revision notes ke liye.</li>
+        <li><strong>🔬 Interactive Diagram Lab (8 Labs)</strong> — NCERT diagrams ko tap karke aur label karke seekhne ke liye.</li>
+        <li><strong>🃏 Smart 3D Flashcards (668 Cards)</strong> — Formulas, SI Units aur definitions pakki karne ke liye.</li>
+        <li><strong>🎯 Competency Quiz Arena (650 Questions)</strong> — Mock Test, Rapid Fire aur Assertion-Reason practice ke liye.</li>
+      </ol>
+      <div class="intro-wa-note">
+        💬 <strong>Special Note:</strong> Agar aapko Maths, SST ya dusre subjects ke liye bhi aisa hi smart study material chahiye, ya aap apna feedback share karna chahte hain, toh upar diye gaye <strong>Feedback</strong> button se seedha <strong>Rishi Sir</strong> ko WhatsApp par connect karein! <strong>All the best for your exams!</strong>
+      </div>
+    </div>
+
+    <div class="modal-audio-controls">
+      <button class="audio-cta" id="playIntroBtn" onclick="playIntroAudio()">🔊 Listen Welcome Intro</button>
+      <button class="audio-cta stop" onclick="stopIntroAudio()">⏹ Stop</button>
+    </div>
+  </div>
+</div>
+
+<!-- Optional custom MP3 voiceover (place intro_home.mp3 in same folder to override TTS) -->
+<audio id="customIntroAudio" src="intro_home.mp3" preload="none"></audio>
+
+<script>
+  /* ================= 1. DOMAIN LOCK SECURITY ================= */
+  (function enforceDomainLock() {
+    const allowedDomains = [
+      '9thcbsesciencehome.vercel.app',
+      'www.9thcbsesciencehome.vercel.app',
+      'localhost',
+      '127.0.0.1'
+    ];
+    const currentHost = window.location.hostname.toLowerCase();
+    if (!allowedDomains.includes(currentHost)) {
+      document.body.innerHTML = `
+        <div class="lock-screen">
+          <div class="lock-card">
+            <h1>🔒 Unauthorized Copy Detected</h1>
+            <p>This educational web application is protected and authorized to run only on the official <strong>GYANU AI by Rishi Sir</strong> portal (<strong>9thcbsesciencehome.vercel.app</strong>).</p>
+            <p style="font-size:0.82rem;color:#94a3b8;margin-top:16px;">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</p>
+          </div>
+        </div>
+      `;
+      throw new Error('Unauthorized Domain');
+    }
+  })();
+
+  /* ================= 2. ANTI-COPY & ANTI-PRINT PROTECTION ================= */
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+      (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))
+    ) {
+      e.preventDefault();
+    }
+  });
+
+  const INTRO_SCRIPT_TEXT = "Hello students! Welcome to Gyanu AI by Rishi Sir. CBSE Class 9 Science ke Complete Digital Learning Studio mein aapka swagat hai! Yahan aapko aapki NCERT Science book ke sabhi 13 chapters ke liye 6 powerful learning studios ek hi jagah milte hain: Video Lectures Hub, Audio Podcast Studio, Smart Notes Hub, Interactive Diagram Lab, 668 Smart 3D Flashcards aur 650 questions wala Competency Quiz Arena! Agar aapko Maths, SST ya dusre subjects ke liye bhi aisa hi smart study material chahiye, ya aap apna feedback share karna chahte hain, toh upar diye gaye Feedback button se seedha Rishi Sir ko WhatsApp par connect karein! All the best for your exams!";
+
+  const KEY_DARK = 'gyanu_cbse9_fc_dark_v1';
+  const KEY_NAME = 'gyanu_cbse9_student_name_v1';
+
+  function openIntroModal() {
+    document.getElementById('introModal').classList.add('open');
+  }
+
+  function closeIntroModal() {
+    stopIntroAudio();
+    document.getElementById('introModal').classList.remove('open');
+  }
+
+  function playIntroAudio() {
+    stopIntroAudio();
+    const mp3 = document.getElementById('customIntroAudio');
+    const playPromise = mp3.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => {
+        speakHinglishFallback();
+      });
+    } else {
+      speakHinglishFallback();
+    }
+  }
+
+  function speakHinglishFallback() {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(INTRO_SCRIPT_TEXT);
+    u.lang = 'en-IN';
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
+  }
+
+  function stopIntroAudio() {
+    const mp3 = document.getElementById('customIntroAudio');
+    if (mp3) { mp3.pause(); mp3.currentTime = 0; }
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+
+  function changeStudentName() {
+    const cur = localStorage.getItem(KEY_NAME) || '';
+    const val = prompt('Enter your first name for Gyanu AI:', cur);
+    if (val && val.trim()) {
+      try { localStorage.setItem(KEY_NAME, val.trim()); } catch (e) {}
+      document.getElementById('studentGreeting').textContent = `Welcome back, ${val.trim()}! Ready to score 95%+?`;
+    }
+  }
+
+  function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    const isDark = document.body.classList.contains('dark-mode');
+    try { localStorage.setItem(KEY_DARK, isDark); } catch (e) {}
+    document.getElementById('themeBtn').innerHTML = isDark ? '☀️ Light' : '🌙 Night';
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    if (localStorage.getItem(KEY_DARK) === 'true') {
+      document.body.classList.add('dark-mode');
+      document.getElementById('themeBtn').innerHTML = '☀️ Light';
+    }
+    const nm = localStorage.getItem(KEY_NAME);
+    if (nm) {
+      document.getElementById('studentGreeting').textContent = `Welcome back, ${nm}! Ready to score 95%+?`;
+    }
+  });
+</script>
+</body>
+</html>
